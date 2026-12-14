@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMax slice">
+  <!-- Original illustration: hills and a neighbourhood street. Not a photograph of a real place. -->
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9CBEA"/><stop offset="1" stop-color="#FDE7BF"/></linearGradient></defs>
+  <rect width="800" height="480" fill="url(#sky)"/>
+  <circle cx="650" cy="90" r="38" fill="#FFF4D8"/>
+  <path d="M0 290 L110 215 L190 245 L330 120 L430 190 L520 150 L660 255 L800 200 V480 H0Z" fill="#6E8C8A"/>
+  <path d="M0 330 Q140 250 290 300 T560 285 T800 305 V480 H0Z" fill="#4F7358"/>
+  <rect y="360" width="800" height="120" fill="#3F5E44"/>
+  <g fill="#FAF8F3">
+    <rect x="60" y="340" width="90" height="70"/><rect x="190" y="320" width="70" height="90"/><rect x="300" y="350" width="110" height="60"/>
+    <rect x="450" y="325" width="85" height="85"/><rect x="575" y="345" width="75" height="65"/><rect x="680" y="332" width="80" height="78"/>
+  </g>
+  <g fill="#B5562F"><path d="M52 342 L105 308 L158 342Z"/><path d="M292 352 L355 320 L418 352Z"/><path d="M567 347 L612 315 L658 347Z"/></g>
+  <g fill="#243B64">
+    <rect x="185" y="312" width="80" height="10"/><rect x="445" y="317" width="95" height="10"/><rect x="675" y="324" width="90" height="10"/>
+    <path d="M78 362h20v22H78zM115 362h20v22h-20zM205 340h16v20h-16zM232 340h16v20h-16zM320 368h22v20h-22zM368 368h22v20h-22zM470 345h18v22h-18zM500 345h18v22h-18zM592 365h18v20h-18zM700 352h18v22h-18zM728 352h18v22h-18z"/>
+  </g>
+  <rect y="410" width="800" height="70" fill="#8A8277"/>
+  <path d="M0 446H800" stroke="#FDE7BF" stroke-width="5" stroke-dasharray="36 28"/>
+  <g fill="#2F5236">
+    <circle cx="25" cy="372" r="30"/><circle cx="170" cy="384" r="24"/><circle cx="430" cy="386" r="26"/><circle cx="556" cy="390" r="20"/><circle cx="780" cy="374" r="32"/>
+  </g>
+</svg>
